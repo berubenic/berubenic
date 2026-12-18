@@ -1,5 +1,5 @@
 <h1>:boom: Hi, I’m Nicholas!</h1>
-<p>I am a Software Engineer from Canada. &#127464;&#127462;<p>
+<p>I am a Software Developer from Canada. &#127464;&#127462;<p>
 <p>I'm billingual in French and English.</p>
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=berubenic&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
